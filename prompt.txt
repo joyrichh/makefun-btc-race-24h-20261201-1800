@@ -1,0 +1,1 @@
+Build the BTC race bot: a low-trade-count momentum bot that passes the dev gate with margin.

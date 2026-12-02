@@ -1,0 +1,36 @@
+{
+  "label": "resume-audit-final-2",
+  "start_bar": 0,
+  "end_bar": 1440,
+  "net_pnl_usdc": 36.419908,
+  "trades": 7,
+  "buys": 4,
+  "minimum_buy_usdc": 1000,
+  "max_drawdown_pct": 1.4250368378090228,
+  "fees_usdc": 3.280202,
+  "rejections": [],
+  "no_future_bars": true,
+  "aborted": null,
+  "orders_sha256": "a4e20bd10a623ff3ec761a2bd60c03178b0867dfd2f5d3154535977700828a18",
+  "doubled_fees": {
+    "net_pnl_usdc": 33.121167,
+    "trades": 7,
+    "buys": 4,
+    "minimum_buy_usdc": 1000,
+    "max_drawdown_pct": 1.4641556122550805,
+    "fees_usdc": 6.551174,
+    "rejections": [],
+    "no_future_bars": true,
+    "aborted": null
+  },
+  "provenance": {
+    "dataset_sha256": "387db2efe3cd539a3d4e65136a5d665eea06351fa35359a1766bfdb892591ef2",
+    "harness_archive_sha256": "94dbfcbf6f34d95e012b6a7c951252aae3a6d45e81e5d09a0c472e6c088d7275",
+    "bars_engine_sha256": "ca22efec46c8b3130b4a8f2c2e50f119c8bf49a1f2b193e20a127176c02ae8e7",
+    "bot_source_sha256": "c2c6fe1d40b1aba98b19295fc364878c7fb915ddbcd07e4d5ef890b360e7db7e",
+    "node_version": "v24.22.1",
+    "seed": "0",
+    "scored_start_ms": 1796061600000,
+    "scored_end_ms": 1796148000000
+  }
+}
